@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/75asu/ducat/compare/v0.5.0...v0.5.1) (2026-12-29)
+
+
+### Documentation
+
+* add a demo video to the site and README ([#8](https://github.com/75asu/ducat/issues/8)) ([f0577b7](https://github.com/75asu/ducat/commit/f0577b7074f69e0f2063bb0f91f7745994dcaaea))
+
 ## [0.5.0](https://github.com/75asu/ducat/compare/v0.4.1...v0.5.0) (2026-08-04)
 
 
