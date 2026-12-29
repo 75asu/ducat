@@ -6,6 +6,11 @@
 
 > Named for the gold ducat, the coin that for centuries was accepted across every border , one unit of value everywhere. `ducat` does the same for your bills: one normalized cost signal across every provider you use.
 
+<p align="center">
+  <a href="docs/demo/ducat-demo.mp4"><img alt="The ducat Grafana dashboard with sample data, filtered by month and provider" src="docs/demo/ducat-preview.webp" width="800"></a><br>
+  <sub>One Grafana dashboard for four providers, filtered by month and then to AWS. The bills are made up. <a href="docs/demo/ducat-demo.mp4">Watch the full video</a>.</sub>
+</p>
+
 ---
 
 ## Why
